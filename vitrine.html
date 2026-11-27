@@ -16,7 +16,68 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- PLACEHOLDER: keep structure; full file from local has complete body -->
-<script>location.replace(location.pathname + location.search);</script>
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ic-menu" viewBox="0 0 24 24"><path d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"/></symbol><symbol id="ic-add" viewBox="0 0 24 24"><path d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6v2z"/></symbol><symbol id="ic-search" viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27A6.471 6.471 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></symbol><symbol id="ic-close" viewBox="0 0 24 24"><path d="M19 6.41L17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></symbol><symbol id="ic-settings" viewBox="0 0 24 24"><path d="M19.14 12.94c.04-.3.06-.61.06-.94 0-.32-.02-.64-.07-.94l2.03-1.58a.49.49 0 0 0 .12-.61l-1.92-3.32a.488.488 0 0 0-.59-.22l-2.39.96c-.5-.38-1.03-.7-1.62-.94l-.36-2.54a.484.484 0 0 0-.48-.41h-3.84c-.24 0-.43.17-.47.41l-.36 2.54c-.59.24-1.13.57-1.62.94l-2.39-.96c-.22-.08-.47 0-.59.22L2.74 8.87c-.12.21-.08.47.12.61l2.03 1.58c-.05.3-.09.63-.09.94s.02.64.07.94l-2.03 1.58a.49.49 0 0 0-.12.61l1.92 3.32c.12.22.37.29.59.22l2.39-.96c.5.38 1.03.7 1.62.94l.36 2.54c.05.24.24.41.48.41h3.84c.24 0 .44-.17.47-.41l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .59-.22l1.92-3.32c.12-.22.07-.47-.12-.61l-2.01-1.58zM12 15.6c-1.98 0-3.6-1.62-3.6-3.6s1.62-3.6 3.6-3.6 3.6 1.62 3.6 3.6-1.62 3.6-3.6 3.6z"/></symbol><symbol id="ic-home-plein" viewBox="0 0 24 24"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></symbol><symbol id="ic-home-ligne" viewBox="0 0 24 24"><path d="M12 5.69l5 4.5V18h-2v-6H9v6H7v-7.81l5-4.5M12 3L2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></symbol><symbol id="ic-store-plein" viewBox="0 0 24 24"><path d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z"/></symbol><symbol id="ic-store-ligne" viewBox="0 0 24 24"><path d="M18.36 9l.6 3H5.04l.6-3h12.72M20 4H4v2h16V4zm0 3H4l-1 5v2h1v6h10v-6h4v6h2v-6h1v-2l-1-5zM6 18v-4h6v4H6z"/></symbol><symbol id="ic-chat-plein" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></symbol><symbol id="ic-chat-ligne" viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-1.99.9-1.99 2L2 22l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5.17L4 17.17V4h16v12z"/></symbol><symbol id="ic-cart-plein" viewBox="0 0 24 24"><path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49A1.003 1.003 0 0 0 20 4H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></symbol><symbol id="ic-cart-ligne" viewBox="0 0 24 24"><path d="M15.55 13c.75 0 1.41-.41 1.75-1.03l3.58-6.49A.996.996 0 0 0 20.01 4H5.21l-.94-2H1v2h2l3.6 7.59-1.35 2.44C4.52 15.37 5.48 17 7 17h12v-2H7l1.1-2h7.45zM6.16 6h12.15l-2.76 5H8.53L6.16 6zM7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zm10 0c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.9-2-2-2z"/></symbol><symbol id="ic-person-plein" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></symbol><symbol id="ic-person-ligne" viewBox="0 0 24 24"><path d="M12 6c1.1 0 2 .9 2 2s-.9 2-2 2-2-.9-2-2 .9-2 2-2m0 9c2.7 0 5.8 1.29 6 2v1H6v-.99c.2-.72 3.3-2.01 6-2.01m0-11C9.79 4 8 5.79 8 8s1.79 4 4 4 4-1.79 4-4-1.79-4-4-4zm0 9c-2.67 0-8 1.34-8 4v3h16v-3c0-2.66-5.33-4-8-4z"/></symbol><symbol id="ic-check" viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></symbol><symbol id="ic-bookmark-plein" viewBox="0 0 24 24"><path d="M17 3H7c-1.1 0-1.99.9-1.99 2L5 21l7-3 7 3V5c0-1.1-.9-2-2-2z"/></symbol><symbol id="ic-bookmark-ligne" viewBox="0 0 24 24"><path d="M17 3H7c-1.1 0-2 .9-2 2v16l7-3 7 3V5c0-1.1-.9-2-2-2zm0 15l-5-2.18L7 18V5h10v13z"/></symbol></svg>
+
+    <header class="fb-entete">
+        <div class="fb-logo" id="v-logo">Boutique</div>
+        <div class="fb-actions">
+            <button class="fb-rond" type="button" onclick="ouvrirParametres()" aria-label="Paramètres" title="Paramètres"><svg class="ic" aria-hidden="true"><use href="#ic-settings"></use></svg></button>
+            <a href="index.html" class="lien-retour">← Boutiques</a>
+        </div>
+    </header>
+
+    <main class="accueil">
+
+        <section class="hero">
+            <img id="v-photo" class="photo-hero" alt="" hidden>
+            <span class="badge">🏪 Bienvenue</span>
+            <h1 id="v-nom">Chargement…</h1>
+            <p id="v-description"></p>
+            <div class="contact-boutique">
+                <button id="v-suivre" class="bouton-principal bouton-suivre" type="button" hidden>Suivre</button>
+                <a id="v-tel" class="bouton-principal" hidden>📞 Appeler la boutique</a>
+                <a id="v-whatsapp" class="bouton-principal bouton-whatsapp" hidden>💬 Écrire sur WhatsApp</a>
+                <button id="v-discuter" class="bouton-principal bouton-discuter" type="button">💬 Discuter avec la boutique</button>
+                <button id="v-statuts" class="bouton-principal bouton-statuts" type="button" hidden>📣 Nouveaux arrivages</button>
+            </div>
+        </section>
+
+        <section class="fonctionnalites">
+            <h2>Nos produits</h2>
+            <div id="v-produits" class="grille-produits"></div>
+        </section>
+
+        <p class="pied-vitrine">Propulsé par Dukani</p>
+
+    </main>
+
+    <div id="commande" class="fenetre">
+        <div class="creation-box">
+            <button class="fermer" onclick="fermerCommande()">✕</button>
+            <h2>🛒 Commander</h2>
+            <p class="sous-titre" id="c-produit"></p>
+
+            <label>Quantité</label>
+            <input id="c-quantite" type="number" min="1" value="1">
+
+            <label>Votre nom</label>
+            <input id="c-client" type="text" placeholder="Ex : Marie" maxlength="80">
+
+            <label>Votre téléphone</label>
+            <input id="c-telephone" type="tel" placeholder="Ex : 08XXXXXXXX" maxlength="30">
+
+            <div id="c-paiement-bloc" hidden>
+                <label>Mode de paiement</label>
+                <select id="c-paiement"></select>
+            </div>
+
+            <button class="creer" id="c-bouton" onclick="envoyerCommande()">Envoyer la commande</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+    <script src="statuts.js"></script>
+    <script src="vitrine.js"></script>
 </body>
 </html>
