@@ -10,6 +10,7 @@
   <text x="200" y="340" text-anchor="middle"
         font-family="Arial Black, Helvetica Neue, Arial, sans-serif"
         font-weight="800" font-size="290" fill="#ffffff">D</text>
+  <!-- bag -->
   <rect x="310" y="210" width="120" height="130" rx="16" fill="#ffffff"/>
   <path d="M340 218 C340 175 400 175 400 218" fill="none" stroke="#ffffff" stroke-width="16" stroke-linecap="round"/>
 </svg>
